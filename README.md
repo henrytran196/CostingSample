@@ -38,7 +38,7 @@ AI tooling was used to help structure the sample, review implementation ideas, a
 
 ## Prerequisites
 
-- .NET 8 SDK
+- .NET 10 SDK
 - Python 3.10 or later
 
 ## Running the Project
