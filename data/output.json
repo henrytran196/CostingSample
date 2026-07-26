@@ -1,0 +1,95 @@
+{
+  "sharedCosts": {
+    "fuelCost": 120000.00,
+    "terminalCost": 48000.00,
+    "administrativeCost": 18000.00
+  },
+  "shipments": [
+    {
+      "shipmentId": "SHP-1001",
+      "customer": "Northstar Foods",
+      "segment": "Agriculture",
+      "revenue": 85000.00,
+      "tonMiles": 82500,
+      "fuelCost": 18299.45,
+      "terminalCost": 8000.00,
+      "administrativeCost": 3000.00,
+      "totalAllocatedCost": 29299.45,
+      "profit": 55700.55,
+      "profitMarginPercent": 65.53
+    },
+    {
+      "shipmentId": "SHP-1002",
+      "customer": "Blue River Logistics",
+      "segment": "Intermodal",
+      "revenue": 125000.00,
+      "tonMiles": 162000,
+      "fuelCost": 35933.44,
+      "terminalCost": 6000.00,
+      "administrativeCost": 3000.00,
+      "totalAllocatedCost": 44933.44,
+      "profit": 80066.56,
+      "profitMarginPercent": 64.05
+    },
+    {
+      "shipmentId": "SHP-1003",
+      "customer": "Prairie Grain Cooperative",
+      "segment": "Agriculture",
+      "revenue": 70000.00,
+      "tonMiles": 52000,
+      "fuelCost": 11534.20,
+      "terminalCost": 7000.00,
+      "administrativeCost": 3000.00,
+      "totalAllocatedCost": 21534.20,
+      "profit": 48465.80,
+      "profitMarginPercent": 69.24
+    },
+    {
+      "shipmentId": "SHP-1004",
+      "customer": "Summit Home Goods",
+      "segment": "Consumer Products",
+      "revenue": 110000.00,
+      "tonMiles": 49500,
+      "fuelCost": 10979.67,
+      "terminalCost": 5000.00,
+      "administrativeCost": 3000.00,
+      "totalAllocatedCost": 18979.67,
+      "profit": 91020.33,
+      "profitMarginPercent": 82.75
+    },
+    {
+      "shipmentId": "SHP-1005",
+      "customer": "Red Canyon Materials",
+      "segment": "Industrial Products",
+      "revenue": 65000.00,
+      "tonMiles": 150000,
+      "fuelCost": 33271.72,
+      "terminalCost": 18000.00,
+      "administrativeCost": 3000.00,
+      "totalAllocatedCost": 54271.72,
+      "profit": 10728.28,
+      "profitMarginPercent": 16.51
+    },
+    {
+      "shipmentId": "SHP-1006",
+      "customer": "Evergreen Retail Supply",
+      "segment": "Consumer Products",
+      "revenue": 105000.00,
+      "tonMiles": 45000,
+      "fuelCost": 9981.52,
+      "terminalCost": 4000.00,
+      "administrativeCost": 3000.00,
+      "totalAllocatedCost": 16981.52,
+      "profit": 88018.48,
+      "profitMarginPercent": 83.83
+    }
+  ],
+  "totals": {
+    "revenue": 560000.00,
+    "allocatedFuelCost": 120000.00,
+    "allocatedTerminalCost": 48000.00,
+    "allocatedAdministrativeCost": 18000.00,
+    "allocatedCost": 186000.00,
+    "profit": 374000.00
+  }
+}

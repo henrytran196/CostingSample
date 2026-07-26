@@ -1,0 +1,31 @@
+# .NET build output
+**/bin/
+**/obj/
+
+# Rider and other IDE settings
+.idea/
+*.sln.iml
+.vs/
+*.user
+*.suo
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Test and coverage artifacts
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Local logs and temporary files
+*.log
+*.tmp
+*~

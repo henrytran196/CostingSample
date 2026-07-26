@@ -1,0 +1,15 @@
+{
+  "sharedCosts": {
+    "fuelCost": 120000.00,
+    "terminalCost": 48000.00,
+    "administrativeCost": 18000.00
+  },
+  "shipments": [
+    { "shipmentId": "SHP-1001", "customer": "Northstar Foods", "segment": "Agriculture", "revenue": 85000.00, "distanceMiles": 1100, "weightTons": 75, "handlingHours": 8 },
+    { "shipmentId": "SHP-1002", "customer": "Blue River Logistics", "segment": "Intermodal", "revenue": 125000.00, "distanceMiles": 1800, "weightTons": 90, "handlingHours": 6 },
+    { "shipmentId": "SHP-1003", "customer": "Prairie Grain Cooperative", "segment": "Agriculture", "revenue": 70000.00, "distanceMiles": 650, "weightTons": 80, "handlingHours": 7 },
+    { "shipmentId": "SHP-1004", "customer": "Summit Home Goods", "segment": "Consumer Products", "revenue": 110000.00, "distanceMiles": 900, "weightTons": 55, "handlingHours": 5 },
+    { "shipmentId": "SHP-1005", "customer": "Red Canyon Materials", "segment": "Industrial Products", "revenue": 65000.00, "distanceMiles": 1500, "weightTons": 100, "handlingHours": 18 },
+    { "shipmentId": "SHP-1006", "customer": "Evergreen Retail Supply", "segment": "Consumer Products", "revenue": 105000.00, "distanceMiles": 750, "weightTons": 60, "handlingHours": 4 }
+  ]
+}
