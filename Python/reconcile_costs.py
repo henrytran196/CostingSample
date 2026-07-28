@@ -6,9 +6,6 @@ from decimal import Decimal
 from pathlib import Path
 from typing import Any
 
-CENT = Decimal("0.01")
-
-
 def load_output() -> dict[str, Any]:
     path = Path(__file__).resolve().parent.parent / "data" / "output.json"
     with path.open(encoding="utf-8") as file:
