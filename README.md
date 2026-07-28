@@ -34,7 +34,18 @@ The cost drivers are deliberately simplified for clarity. A production system co
 
 ## AI Tooling Disclosure
 
-AI tooling was used to help structure the sample, review implementation ideas, and identify potential edge cases. The final design, calculations, validation approach, and code were reviewed and verified by the author. No proprietary or confidential source code or business logic was used.
+AI tooling was used as a development assistant throughout this sample project. Specifically, it was used to:
+
+* Brainstorm project ideas and overall solution structure.
+* Review and refactor portions of the implementation for readability and maintainability.
+* Suggest clearer variable, method, and class names.
+* Generate and refine unit test cases based on the implemented business logic.
+* Draft and organize the C# project README documentation.
+* Generate the companion Python reconciliation script used to validate the C# output.
+* Review the code for potential edge cases and implementation improvements.
+
+The overall project design, Activity-Based Costing approach, allocation methodology, calculations, validation strategy, and final code were reviewed, verified, and approved by the author. AI-generated suggestions were evaluated and modified where appropriate. No proprietary or confidential source code, business logic, or company intellectual property was used in creating this sample.
+
 
 ## Prerequisites
 
